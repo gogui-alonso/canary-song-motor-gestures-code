@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article and this software record."
+title: "Code for the motor gestures of canary song (P0, P1, P2 and pulsatile syllables)"
+type: software
+authors:
+  - family-names: Alonso
+    given-names: Rodrigo G.
+license: MIT
+preferred-citation:
+  type: article
+  title: "An integrated model for motor control of song in Serinus canaria"
+  authors:
+    - family-names: Alonso
+      given-names: Rodrigo G.
+    - family-names: Amador
+      given-names: Ana
+    - family-names: Mindlin
+      given-names: Gabriel B.
+  journal: "Journal of Physiology-Paris"
+  volume: 110
+  issue: 3
+  start: 127
+  end: 139
+  year: 2016
+  doi: 10.1016/j.jphysparis.2016.12.003
