@@ -1,5 +1,4 @@
-# Code for the motor gestures of canary song (four syllable types)
-
+# Computational model of vocal motor control in the canary: simulation code for four syllable types
 Simulation code used to generate the motor gestures (pressure and syringeal tension) and the
 resulting synthetic sound for four syllable types of the domestic canary (*Serinus canaria*):
 **P0**, **P1** (down), **P2** and **pulsatile** (up).
