@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the article and this software record."
-title: "Code for the motor gestures of canary song (P0, P1, P2 and pulsatile syllables)"
+title: "Computational model of vocal motor control in the canary: simulation code for four syllable types"
 type: software
 authors:
   - family-names: Alonso
